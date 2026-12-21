@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RAP Studio · 关系核对工作台</title>
+<link rel="stylesheet" href="app.css"></head>
+<body>
+<header><div class="bar"><strong><i aria-hidden="true"></i> RAP Studio</strong><span class="tag">模拟数据</span><span class="space"></span><button data-do="undo" id="undo">↶ 撤销</button><button data-do="redo" id="redo">↷ 重做</button><button data-do="tour" class="main">▶　演示模式</button></div></header>
+<div class="hero"><div class="inside"><div class="orbit">FUDAN 2023　/　B.HOME</div><div class="heroTitle">RAP Studio<span></span></div><div class="sub">浏览元件关系，比较并恢复观察视图</div></div></div>
+<main>
+<nav id="nav"></nav>
+<div id="tour" hidden></div>
+<div class="summary" id="summary"></div>
+<section id="data" hidden></section>
+<section id="net" hidden>
+<div class="row"><h1>关系核对</h1><span class="space"></span><select id="jump" aria-label="选择当前节点"></select><button data-do="save" class="main">保存版本</button></div>
+<div class="columns">
+<article><div class="row tools"><div id="filters"></div><span class="space"></span><button data-do="local" id="local">只看相邻</button></div>
+<div class="plot"><svg id="graph" viewBox="0 0 680 392" aria-label="可交互的七节点关系图"></svg></div>
+<div class="row legend"><span>⟶　引用</span><span style="color:#5366a4">┄┄　双生</span><span class="space"></span><button data-do="zoom" data-n="-1" aria-label="缩小">−</button><button data-do="zoom" data-n="0" id="scale">100%</button><button data-do="zoom" data-n="1" aria-label="放大">＋</button></div></article>
+<article id="detail" aria-live="polite"></article></div><div id="crumbs" class="row"></div></section>
+<section id="desk" hidden></section>
+<section id="help" hidden></section>
+<footer><div class="row"><span id="status"></span><span class="space"></span><button data-do="share">复制当前视图</button><button data-do="export">导出 JSON</button><button data-do="import">导入</button><input id="file" type="file" accept=".json" hidden><button data-do="reset">重置</button></div>
+<p>RAP Studio 2.1　·　独立交互原型　/　虚构记录与关系，仅用于软件演示　·　<a href="https://2023.igem.wiki/fudan/software/" target="_blank" rel="noopener">复旦原作 ↗</a></p></footer></main>
+<dialog id="modal"><form id="form"><h2 id="question"></h2><p id="hint"></p><input id="answer" maxlength="24" aria-label="版本名称"><div class="row"><button type="button" data-do="cancel">取消</button><button class="main" id="ok">确定</button></div></form></dialog>
+<div id="toast" role="status"></div>
+<script src="studio.js"></script></body></html>

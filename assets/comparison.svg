@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 448" width="1040" height="448" font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" font-size="21" fill="#422b22">
+<rect width="1040" height="448" rx="22" fill="#702912"/><text x="40" y="57" fill="#ffcaab" font-size="24" font-weight="700">RAP Studio　 /　02.1</text><text x="991" y="57" text-anchor="end" fill="white">演示示意　·　5 个字段中有 3 项变化</text>
+<rect x="30" y="86" width="980" height="330" rx="14" fill="#fff"/>
+<rect x="50" y="201" width="940" height="150" rx="9" fill="#ffe7d6"/>
+<g font-weight="700"><text x="80" y="129">比较字段</text><text x="364" y="129">版本 A　来源</text><text x="687" y="129">版本 B　核对</text></g>
+<path d="M55 147H985" stroke="#d3e1e6"/>
+<text x="80" y="182">记录</text><text x="364" y="182">D-02.1</text><text x="687" y="182">D-02.1</text>
+<g fill="#a63717" font-weight="600">
+<text x="80" y="236">观察点</text><text x="364" y="236">P-01</text><text x="687" y="236">P-04</text>
+<text x="80" y="284">关系</text><text x="364" y="284">全部</text><text x="687" y="284">双生</text>
+<text x="80" y="332">范围</text><text x="364" y="332">全图</text><text x="687" y="332">相邻</text></g>
+<text x="80" y="389">缩放</text><text x="364" y="389">100%</text><text x="687" y="389">100%</text></svg>
